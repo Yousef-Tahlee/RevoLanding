@@ -110,7 +110,7 @@ button { background:none; border:0; padding:0; }
 .bubble small,.sectors small { display:block; color:var(--ink-muted); font-size:13px; }
 .bubble strong { font-size:16px; }
 .stamp { display:grid; place-items:center; width:44px; aspect-ratio:1; border-radius:15px; color:var(--signal); background:#eaf1ff; flex:none; }
-.ask { top:12%; right:-2%; }
+.ask { top:23%; right:-4%; }
 .ask .stamp { background:#11b970; color:white; border-radius:50%; }
 .bubble .ic { width:26px; height:26px; }
 .received { bottom:13%; left:-3%; }
@@ -214,7 +214,9 @@ button { background:none; border:0; padding:0; }
  .actions .btn { font-size:16px; padding-inline:15px; }
  .handset { transform:rotate(-5deg) scale(.94); }
  .bubble { padding:10px; gap:6px; }
- .ask { right:-6%; top:7%; }
+ .bubble strong { font-size:14px; }
+ .bubble .stamp { width:36px; }
+ .ask { right:-6%; top:22%; }
  .received { left:-7%; bottom:6%; }
 }
 @media(max-width:960px) {
@@ -268,7 +270,7 @@ button { background:none; border:0; padding:0; }
  .bubble .ic { width:21px; }
  .bubble strong { font-size:13px; }
  .bubble small { font-size:11px; }
- .ask { right:-7px; top:11%; }
+ .ask { right:-7px; }
  .received { bottom:0; left:-6px; }
  .sectors { gap:10px; padding-block:20px; }
  .sectors a { padding:13px 9px; gap:8px; border-radius:13px; }
@@ -325,7 +327,7 @@ button { background:none; border:0; padding:0; }
 @media(max-width:385px) { .mobile-contact { display:block; } }
 @media(max-width:580px) {
   .splash:not(.tool-hero) .art { min-height:490px; }
-  .ask { top:4%; }
+  .ask { top:0; }
   .received { bottom:0; }
 }
 @media(min-width:581px) {
