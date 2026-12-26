@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>REVO | نظّم استقبال طلبات عملائك</title>
-  <meta name="description" content="تجربة رقمية بسيطة يختار فيها عميلك ما يريد، فيصلك طلب واضح وجاهز للمتابعة عبر واتساب. للمتاجر والمراكز العلاجية وشركات الطاقة الشمسية والمعاهد التدريبية.">
+  <title>ريفو REVO | تنظيم الطلبات والحجوزات عبر واتساب في سوريا</title>
+  <meta name="description" content="تصمّم ريفو (REVO) نماذج طلب وحجز للأعمال في سوريا. جرّب كيف يصلك طلب متجر أو موعد عيادة أو تسجيل دورة أو استفسار عن الطاقة الشمسية في رسالة واتساب واحدة.">
   <meta name="theme-color" content="#EDF5F8">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://start.revotech.systems/">
   <meta property="og:url" content="https://start.revotech.systems/">
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="ar_AR">
+  <meta property="og:locale" content="ar_SY">
   <meta property="og:site_name" content="REVO">
-  <meta property="og:title" content="REVO | نظّم استقبال طلبات عملائك">
-  <meta property="og:description" content="يختار عميلك ما يريد بخطوات قليلة، فيصلك طلب واضح وجاهز للمتابعة. اطلب معاينة أولية لعملك عبر واتساب.">
+  <meta property="og:title" content="ريفو REVO | تنظيم الطلبات والحجوزات عبر واتساب في سوريا">
+  <meta property="og:description" content="تصمّم ريفو (REVO) نماذج طلب وحجز للأعمال في سوريا. جرّب كيف يصلك طلب متجر أو موعد عيادة أو تسجيل دورة أو استفسار عن الطاقة الشمسية في رسالة واتساب واحدة.">
   <meta property="og:image" content="https://start.revotech.systems/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -36,12 +36,62 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "REVO",
-    "url": "https://start.revotech.systems/",
-    "logo": "https://start.revotech.systems/assets/revo-avatar.svg",
-    "description": "حلول رقمية تساعد الأعمال على تنظيم استقبال استفسارات العملاء وطلباتهم.",
-    "sameAs": ["https://www.instagram.com/rev0tech/"]
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://start.revotech.systems/#organization",
+        "name": "REVO",
+        "alternateName": "ريفو",
+        "url": "https://start.revotech.systems/",
+        "logo": "https://start.revotech.systems/assets/revo-avatar.svg",
+        "description": "تصمّم ريفو نماذج طلب وحجز للأعمال في سوريا وتقدّم خدمات أتمتة الردود لوكالات التسويق.",
+        "sameAs": [
+          "https://www.instagram.com/rev0tech/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://start.revotech.systems/#website",
+        "url": "https://start.revotech.systems/",
+        "name": "REVO",
+        "alternateName": "ريفو",
+        "inLanguage": "ar",
+        "publisher": {
+          "@id": "https://start.revotech.systems/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://start.revotech.systems/#webpage",
+        "url": "https://start.revotech.systems/",
+        "name": "ريفو REVO | تنظيم الطلبات والحجوزات عبر واتساب في سوريا",
+        "description": "تصمّم ريفو (REVO) نماذج طلب وحجز للأعمال في سوريا. جرّب كيف يصلك طلب متجر أو موعد عيادة أو تسجيل دورة أو استفسار عن الطاقة الشمسية في رسالة واتساب واحدة.",
+        "isPartOf": {
+          "@id": "https://start.revotech.systems/#website"
+        },
+        "inLanguage": "ar",
+        "publisher": {
+          "@id": "https://start.revotech.systems/#organization"
+        },
+        "mainEntity": {
+          "@id": "https://start.revotech.systems/#service"
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://start.revotech.systems/#service",
+        "name": "تصميم نماذج الطلب والحجز عبر واتساب",
+        "provider": {
+          "@id": "https://start.revotech.systems/#organization"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "سوريا"
+        },
+        "description": "تصمّم ريفو (REVO) نماذج طلب وحجز للأعمال في سوريا. جرّب كيف يصلك طلب متجر أو موعد عيادة أو تسجيل دورة أو استفسار عن الطاقة الشمسية في رسالة واتساب واحدة.",
+        "url": "https://start.revotech.systems/"
+      }
+    ]
   }
   </script>
   <script src="content.js" defer></script>
@@ -83,7 +133,7 @@
             h.classList.add("is-revealing");
           })();
         </script>
-        <p class="lead" data-reveal="words" data-delay="380">نصمّم لعملك تجربة رقمية بسيطة تجمع من العميل المعلومات المطلوبة، وترسلها إليك <mark class="hl">طلباً واضحاً وجاهزاً للمتابعة</mark>.</p>
+        <p class="lead" data-reveal="words" data-delay="380">في ريفو (REVO) نصمّم لك رابط طلب أو حجز. يختار عميلك التفاصيل وتستلمها عبر واتساب في <mark class="hl">رسالة واحدة جاهزة للمتابعة</mark>.</p>
         <p class="who-label" data-reveal data-delay="1000">مصممة لأربعة أنواع من الأعمال:</p>
         <ul class="sector-chips" aria-label="أنواع الأعمال">
           <li data-reveal data-delay="1080"><a href="#solar">طاقة شمسية</a></li>
@@ -318,6 +368,7 @@
             </div>
           </div>
         </div>
+        <p class="section-lead"><a class="link-quiet" href="/whatsapp-orders/">كيف تنظّم طلبات واتساب؟ اقرأ الدليل مع أربعة أمثلة</a></p>
       </div>
     </section>
 
@@ -346,6 +397,10 @@
       <h2 id="faq-title" data-reveal="words">أسئلة قبل أن تبدأ</h2>
       <div class="faq">
         <details data-reveal data-step="90">
+          <summary>ما هي ريفو (REVO) ومن تخدم؟</summary>
+          <p>ريفو فريق يصمّم نماذج طلب وحجز للأعمال في سوريا. نجهّز للمتاجر نماذج شراء، وللعيادات طلبات مواعيد، وللمعاهد طلبات تسجيل، ولشركات الطاقة الشمسية نماذج استفسار. ونعمل أيضاً مع <a href="/agencies/">وكالات التسويق لأتمتة الردود باسم الوكالة</a>.</p>
+        </details>
+        <details data-reveal data-step="90">
           <summary>هل أحتاج إلى خبرة تقنية لاستخدام النظام؟</summary>
           <p>لا. نصمم كل شيء ليكون واضحاً لك ولفريقك، ونشرح لكم طريقة التعامل مع الطلبات قبل التسليم.</p>
         </details>
@@ -355,7 +410,7 @@
         </details>
         <details data-reveal data-step="90">
           <summary>كيف سأستقبل الطلبات؟</summary>
-          <p>نحدد معك المكان الأنسب لاستقبالها حسب طريقة عملك، بحيث يصلك كل طلب مرتباً وواضحاً وجاهزاً للمتابعة.</p>
+          <p>يمكن أن يصلك ملخّص الطلب في رسالة واتساب واحدة، أو نتفق معك على قناة أخرى تناسب فريقك. يراجع فريقك التفاصيل ويتواصل مع العميل لتأكيد الطلب أو الموعد.</p>
         </details>
         <details data-reveal data-step="90">
           <summary>هل أستطيع تعديل الأسئلة لاحقاً؟</summary>
@@ -432,6 +487,10 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <svg class="wordmark" viewBox="0 0 2782.25 715.8203125" role="img" aria-label="REVO" focusable="false"><use href="#revo-wordmark"/></svg>
+      <nav aria-label="خدمات وأدلّة ريفو">
+        <a href="/whatsapp-orders/">دليل تنظيم طلبات واتساب</a> ·
+        <a href="/agencies/">خدمات ريفو لوكالات التسويق</a>
+      </nav>
       <p>الأمثلة في هذه الصفحة للتوضيح.</p>
     </div>
   </footer>

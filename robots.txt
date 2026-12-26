@@ -1,4 +1,6 @@
 User-agent: *
-Allow: /
 Disallow: /for/
 Disallow: /_tpl/
+Allow: /
+
+Sitemap: https://start.revotech.systems/sitemap.xml
