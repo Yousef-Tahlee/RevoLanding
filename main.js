@@ -138,8 +138,11 @@
     var label = catId ? categoryLabel(catId) : null;
     var text = label && m.withCategory ? m.withCategory.replace("{category}", label) : (m.general || "مرحباً REVO");
     if (selectedChannel && m.channel) text += "\n" + m.channel.replace("{channel}", selectedChannel);
+    var market = $("#market");
+    if (market) text += "\nالسوق: " + market.selectedOptions[0].textContent + ".";
     return text;
   }
+  window.addEventListener("revo:market", refreshWaLinks);
   function waUrl(catId) {
     var number = String(cfg.whatsappNumber || "").replace(/\D/g, "");
     var text = encodeURIComponent(waMessage(catId));
@@ -215,14 +218,6 @@
     });
   });
 
-  /* ---------- 1 · Hero scene replay ---------- */
-  var scene = $("#hero-scene"), replay = $("#hero-replay");
-  if (scene && replay) {
-    replay.addEventListener("click", function () {
-      scene.classList.remove("is-playing"); void scene.offsetWidth; scene.classList.add("is-playing");
-    });
-  }
-
   /* ---------- 2 · Compare ---------- */
   var baAfter = $(".ba-after");
   $all('input[name="ba"]').forEach(function (r) {
@@ -239,15 +234,17 @@
     if (!device) return;
     device.setAttribute("data-step", String(n));
     dots.forEach(function (d, i) { d.classList.toggle("is-on", i === n - 1); });
-    steps.forEach(function (s) { s.classList.toggle("is-active", Number(s.getAttribute("data-step-n")) === n); });
+    steps.forEach(function (s, i) {
+      s.classList.toggle("is-active", i + 1 === n);
+      $("button", s).setAttribute("aria-pressed", String(i + 1 === n));
+    });
     if (n === 4 && !storyDone) { storyDone = true; trackRevoEvent("story_completed", {}); }
   }
-  if (device && steps.length && "IntersectionObserver" in window) {
+  if (device && steps.length) {
     setStep(1);
-    var storyObserver = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) { if (e.isIntersecting) setStep(Number(e.target.getAttribute("data-step-n"))); });
-    }, { rootMargin: "-45% 0px -45% 0px" });
-    steps.forEach(function (s) { storyObserver.observe(s); });
+    steps.forEach(function (step, i) {
+      step.addEventListener("click", function () { setStep(i + 1); });
+    });
   }
 
   /* ---------- 4 · Choose a business and try it ---------- */
@@ -374,7 +371,7 @@
         tabs[next].click(); tabs[next].focus();
       });
     });
-    selectSector("solar", { initial: true });
+    selectSector("stores", { initial: true });
   }
 
   function applyHash(scroll) {

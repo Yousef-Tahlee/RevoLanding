@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 300" role="img" aria-label="عطر عود">
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="0.91" y2="0.5"><stop stop-color="#946749"/><stop offset=".46" stop-color="#f5d8ab"/><stop offset=".74" stop-color="#f9e6c6"/><stop offset="1" stop-color="#d6a578"/></linearGradient>
+ <linearGradient id="floor" x2=".15" y2="1"><stop stop-color="#f8dfb3"/><stop offset="1" stop-color="#bc8052"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#6c3810"/><stop offset=".06" stop-color="#efbc68"/><stop offset=".17" stop-color="#fff0b8"/><stop offset=".27" stop-color="#d4953f"/><stop offset=".58" stop-color="#7d420b"/><stop offset=".84" stop-color="#eebe6c"/><stop offset=".96" stop-color="#fee4a0"/><stop offset="1" stop-color="#9f5921"/></linearGradient>
+ <linearGradient id="lid"><stop stop-color="#090a0d"/><stop offset=".14" stop-color="#211f20"/><stop offset=".22" stop-color="#635954"/><stop offset=".29" stop-color="#2e2b2b"/><stop offset=".71" stop-color="#090908"/><stop offset=".9" stop-color="#312828"/><stop offset=".96" stop-color="#54453b"/><stop offset="1" stop-color="#101110"/></linearGradient>
+ <linearGradient id="glass"><stop stop-color="#672f12"/><stop offset=".035" stop-color="#f5ca82"/><stop offset=".076" stop-color="#602207"/><stop offset=".17" stop-color="#b9540c"/><stop offset=".34" stop-color="#6c2403"/><stop offset=".65" stop-color="#2f0b02"/><stop offset=".9" stop-color="#571d07"/><stop offset=".96" stop-color="#f9bd61"/><stop offset="1" stop-color="#592b10"/></linearGradient>
+ <linearGradient id="juice" x2=".25" y2="1"><stop stop-color="#431200"/><stop offset=".49" stop-color="#7c2c00"/><stop offset=".87" stop-color="#ed8b16"/><stop offset="1" stop-color="#782d0a"/></linearGradient>
+ <pattern id="rib" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0v4" stroke="#f5d4be" opacity=".33"/><path d="M2 0v4" stroke="#000" opacity=".65"/></pattern>
+ <filter id="blur" x="-40%" y="-50%" width="200%" height="220%"><feGaussianBlur stdDeviation="8"/></filter>
+ <filter id="fine"><feTurbulence baseFrequency=".6" numOctaves="3" stitchTiles="stitch"/></filter>
+ <path id="b" d="M209 115Q210 99 226 97L314 97Q330 99 331 115V244Q331 258 317 259H223Q209 259 209 244Z"/>
+</defs>
+<path fill="url(#wall)" d="M0 0h540v300H0z"/>
+<path filter="url(#blur)" opacity=".69" fill="#8a5637" d="M-20 236L184-42H-20ZM325 232L541-29h44v252Z"/>
+<g filter="url(#blur)" fill="#68412b" opacity=".62" transform="translate(520 -48) rotate(48)"><path d="M0 0Q-52 50-96 182Q-43 84 0 0M12 1Q-14 86-21 194Q12 105 12 1M21 12Q49 99 100 167Q44 42 21 12M-27 10Q-120 51-179 135Q-91 72-27 10"/></g>
+<path fill="url(#floor)" d="M0 216L540 205V300H0Z"/>
+<path filter="url(#blur)" opacity=".82" fill="#724023" d="M540 231L322 232L213 254L540 300Z"/>
+<ellipse cx="283" cy="254" rx="90" ry="10" filter="url(#blur)" fill="#2a0d00"/>
+<g transform="translate(0 -3)">
+ <rect x="237" y="72" width="66" height="31" rx="4" fill="url(#gold)"/>
+ <rect x="226" y="31" width="88" height="51" rx="5" fill="url(#lid)"/><rect x="227" y="34" width="86" height="46" rx="3" fill="url(#rib)"/>
+ <ellipse cx="270" cy="32" rx="43" ry="3" fill="#332d29"/>
+ <path fill="url(#gold)" d="M226 76h88v4h-88zM232 92h76v8h-76z"/>
+ <use href="#b" fill="url(#glass)" stroke="#582704" stroke-width="1.5"/>
+ <rect x="220" y="106" width="99" height="143" rx="13" fill="url(#juice)" stroke="#f6ac4c" stroke-width="2"/>
+ <path fill="none" stroke="#fff0be" stroke-width="3" opacity=".72" d="M215 171v-53q0-15 16-16h65M327 140v98q0 16-13 16h-41"/>
+ <rect x="224" y="130" width="92" height="93" fill="#181411" stroke="url(#gold)" stroke-width="3"/>
+ <rect x="229" y="135" width="82" height="83" fill="none" stroke="#c79a5d" opacity=".65"/>
+ <g text-anchor="middle" fill="#ffdd91" font-family="serif"><path fill="none" stroke="#e3bd7c" d="M270 144l6 9-6 9-6-9zM258 153h24"/><text x="272" y="185" font-size="21" letter-spacing="4">OUD</text><text x="271" y="204" font-size="8" letter-spacing="2">N° 01</text></g>
+ <path d="M219 251h101" stroke="#ffcd79" stroke-width="2"/>
+</g>
+<rect width="540" height="300" opacity=".06" filter="url(#fine)"/>
+</svg>

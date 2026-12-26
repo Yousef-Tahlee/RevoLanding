@@ -3,17 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>أتمتة الردود وطلبات الحجز لوكالات التسويق | ريفو REVO</title>
-  <meta name="description" content="تقدّم ريفو لوكالات التسويق في سوريا خدمة باسم الوكالة تربط الرد على التعليقات والرسائل بنموذج طلب أو حجز، وتوصّل التفاصيل إلى تيليغرام أو Google Sheets.">
-  <meta name="theme-color" content="#EDF5F8">
+  <title>أتمتة الردود لوكالات التسويق في الخليج وسوريا | ريفو REVO</title>
+  <meta name="description" content="تقدّم ريفو لوكالات التسويق في الخليج وسوريا خدمة أتمتة الردود باسم الوكالة وربط الحملات بنماذج الطلب والحجز. جرّب الرد واحسب نسبة الحجز من الاستفسارات.">
+  <meta name="theme-color" content="#f6faff">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://start.revotech.systems/agencies/">
   <meta property="og:url" content="https://start.revotech.systems/agencies/">
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="ar_SY">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:locale:alternate" content="ar_AE">
+  <meta property="og:locale:alternate" content="ar_KW">
+  <meta property="og:locale:alternate" content="ar_QA">
+  <meta property="og:locale:alternate" content="ar_BH">
+  <meta property="og:locale:alternate" content="ar_OM">
+  <meta property="og:locale:alternate" content="ar_SY">
   <meta property="og:site_name" content="REVO">
-  <meta property="og:title" content="أتمتة الردود وطلبات الحجز لوكالات التسويق | ريفو REVO">
-  <meta property="og:description" content="تقدّم ريفو لوكالات التسويق في سوريا خدمة باسم الوكالة تربط الرد على التعليقات والرسائل بنموذج طلب أو حجز، وتوصّل التفاصيل إلى تيليغرام أو Google Sheets.">
+  <meta property="og:title" content="أتمتة الردود لوكالات التسويق في الخليج وسوريا | ريفو REVO">
+  <meta property="og:description" content="تقدّم ريفو لوكالات التسويق في الخليج وسوريا خدمة أتمتة الردود باسم الوكالة وربط الحملات بنماذج الطلب والحجز. جرّب الرد واحسب نسبة الحجز من الاستفسارات.">
   <meta property="og:image" content="https://start.revotech.systems/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -23,90 +29,170 @@
   <link rel="preload" href="/fonts/IBMPlexSansArabic-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/IBMPlexSansArabic-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/resources.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://start.revotech.systems/#organization",
-        "name": "REVO",
-        "alternateName": "ريفو",
-        "url": "https://start.revotech.systems/",
-        "logo": "https://start.revotech.systems/assets/revo-avatar.svg",
-        "description": "تصمّم ريفو نماذج طلب وحجز للأعمال في سوريا وتقدّم خدمات أتمتة الردود لوكالات التسويق.",
-        "sameAs": [
-          "https://www.instagram.com/rev0tech/"
-        ]
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://start.revotech.systems/#website",
-        "url": "https://start.revotech.systems/",
-        "name": "REVO",
-        "alternateName": "ريفو",
-        "inLanguage": "ar",
-        "publisher": {
-          "@id": "https://start.revotech.systems/#organization"
-        }
-      },
-      {
-        "@type": "WebPage",
-        "@id": "https://start.revotech.systems/agencies/#webpage",
-        "url": "https://start.revotech.systems/agencies/",
-        "name": "أتمتة الردود وطلبات الحجز لوكالات التسويق | ريفو REVO",
-        "description": "تقدّم ريفو لوكالات التسويق في سوريا خدمة باسم الوكالة تربط الرد على التعليقات والرسائل بنموذج طلب أو حجز، وتوصّل التفاصيل إلى تيليغرام أو Google Sheets.",
-        "isPartOf": {
-          "@id": "https://start.revotech.systems/#website"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://start.revotech.systems/#organization",
+      "name": "REVO",
+      "alternateName": "ريفو",
+      "url": "https://start.revotech.systems/",
+      "logo": "https://start.revotech.systems/assets/revo-avatar.svg",
+      "description": "تصمّم ريفو نماذج الطلب والحجز وأتمتة الردود للأنشطة التجارية ووكالات التسويق في الخليج وسوريا.",
+      "sameAs": [
+        "https://www.instagram.com/rev0tech/"
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "السعودية"
         },
-        "inLanguage": "ar",
-        "publisher": {
-          "@id": "https://start.revotech.systems/#organization"
+        {
+          "@type": "Country",
+          "name": "الإمارات"
         },
-        "mainEntity": {
-          "@id": "https://start.revotech.systems/agencies/#service"
-        }
-      },
-      {
-        "@type": "Service",
-        "@id": "https://start.revotech.systems/agencies/#service",
-        "name": "أتمتة الردود والطلبات لوكالات التسويق",
-        "provider": {
-          "@id": "https://start.revotech.systems/#organization"
+        {
+          "@type": "Country",
+          "name": "الكويت"
         },
-        "areaServed": {
+        {
+          "@type": "Country",
+          "name": "قطر"
+        },
+        {
+          "@type": "Country",
+          "name": "البحرين"
+        },
+        {
+          "@type": "Country",
+          "name": "عُمان"
+        },
+        {
           "@type": "Country",
           "name": "سوريا"
-        },
-        "description": "تقدّم ريفو لوكالات التسويق في سوريا خدمة باسم الوكالة تربط الرد على التعليقات والرسائل بنموذج طلب أو حجز، وتوصّل التفاصيل إلى تيليغرام أو Google Sheets.",
-        "url": "https://start.revotech.systems/agencies/"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://start.revotech.systems/#website",
+      "url": "https://start.revotech.systems/",
+      "name": "REVO",
+      "alternateName": "ريفو",
+      "inLanguage": "ar",
+      "publisher": {
+        "@id": "https://start.revotech.systems/#organization"
       }
-    ]
-  }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://start.revotech.systems/agencies/#webpage",
+      "url": "https://start.revotech.systems/agencies/",
+      "name": "أتمتة الردود لوكالات التسويق في الخليج وسوريا | ريفو REVO",
+      "description": "تقدّم ريفو لوكالات التسويق في الخليج وسوريا خدمة أتمتة الردود باسم الوكالة وربط الحملات بنماذج الطلب والحجز. جرّب الرد واحسب نسبة الحجز من الاستفسارات.",
+      "isPartOf": {
+        "@id": "https://start.revotech.systems/#website"
+      },
+      "inLanguage": "ar",
+      "publisher": {
+        "@id": "https://start.revotech.systems/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://start.revotech.systems/agencies/#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://start.revotech.systems/agencies/#service",
+      "name": "أتمتة الردود والطلبات لوكالات التسويق",
+      "provider": {
+        "@id": "https://start.revotech.systems/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "السعودية"
+        },
+        {
+          "@type": "Country",
+          "name": "الإمارات"
+        },
+        {
+          "@type": "Country",
+          "name": "الكويت"
+        },
+        {
+          "@type": "Country",
+          "name": "قطر"
+        },
+        {
+          "@type": "Country",
+          "name": "البحرين"
+        },
+        {
+          "@type": "Country",
+          "name": "عُمان"
+        },
+        {
+          "@type": "Country",
+          "name": "سوريا"
+        }
+      ],
+      "description": "تقدّم ريفو لوكالات التسويق في الخليج وسوريا خدمة أتمتة الردود باسم الوكالة وربط الحملات بنماذج الطلب والحجز. جرّب الرد واحسب نسبة الحجز من الاستفسارات.",
+      "url": "https://start.revotech.systems/agencies/"
+    }
+  ]
+}
   </script>
+  <script src="/config.js" defer></script>
+  <link rel="stylesheet" href="/experience.css?v=26g">
+  <script src="/experience.js?v=26g" defer></script>
 </head>
-<body class="resource container">
+<body class="resource">
+  <svg width="0" height="0" class="defs" aria-hidden="true">    <symbol id="revo-wordmark" viewBox="69.3359375 -703.125 2782.25 715.8203125">
+      <path fill-rule="evenodd" fill="currentColor" d="M2501.0 12.6953125Q2393.08984375 12.6953125 2314.4765625 -31.494140625Q2235.86328125 -75.68359375 2193.3828125 -157.470703125Q2150.90234375 -239.2578125 2150.90234375 -351.5625Q2150.90234375 -464.35546875 2193.3828125 -545.8984375Q2235.86328125 -627.44140625 2314.4765625 -671.630859375Q2393.08984375 -715.8203125 2501.48828125 -715.8203125Q2609.3984375 -715.8203125 2688.01171875 -671.630859375Q2766.625 -627.44140625 2809.10546875 -545.8984375Q2851.5859375 -464.35546875 2851.5859375 -351.5625Q2851.5859375 -239.2578125 2809.10546875 -157.470703125Q2766.625 -75.68359375 2688.01171875 -31.494140625Q2609.3984375 12.6953125 2501.0 12.6953125ZM69.3359375 0.0V-703.125H400.87890625Q651.85546875 -703.125 651.85546875 -499.51171875Q651.85546875 -336.0873718261719 478.53778076171875 -303.83087158203125L662.59765625 0.0H493.65234375L316.11328125 -295.8984375H220.21484375V0.0ZM803.71875 0.0V-703.125H1299.8125V-575.68359375H954.59765625V-430.6640625H1247.56640625V-308.59375H954.59765625V-127.44140625H1306.6484375V0.0ZM1644.546875 0.0 1398.94140625 -703.125H1561.05078125L1741.958984375 -117.64026641845703L1922.8671875 -703.125H2084.9765625L1839.37109375 0.0ZM2501.0 -114.74609375Q2561.546875 -114.74609375 2604.515625 -143.06640625Q2647.484375 -171.38671875 2670.43359375 -224.365234375Q2693.3828125 -277.34375 2693.3828125 -351.5625Q2693.3828125 -426.26953125 2670.43359375 -479.00390625Q2647.484375 -531.73828125 2604.515625 -560.05859375Q2561.546875 -588.37890625 2501.0 -588.37890625Q2440.94140625 -588.37890625 2397.97265625 -560.05859375Q2355.00390625 -531.73828125 2332.0546875 -479.00390625Q2309.10546875 -426.26953125 2309.10546875 -351.5625Q2309.10546875 -277.34375 2332.0546875 -224.365234375Q2355.00390625 -171.38671875 2397.97265625 -143.06640625Q2440.94140625 -114.74609375 2501.0 -114.74609375ZM220.21484375 -413.0859375H391.6015625Q444.3359375 -413.0859375 472.900390625 -435.302734375Q501.46484375 -457.51953125 501.46484375 -499.0234375Q501.46484375 -541.015625 472.412109375 -563.4765625Q443.359375 -585.9375 389.16015625 -585.9375H220.21484375Z"/>
+    </symbol>
+</svg>
   <a class="skip" href="#main">انتقل إلى المحتوى</a>
-  <header>
-    <a class="brand" href="/" aria-label="ريفو، الصفحة الرئيسية"><img src="/assets/revo-avatar.svg" width="46" height="46" alt="REVO"></a>
-    <a class="link-quiet" href="/#try">جرّب نماذج ريفو</a>
-  </header>
+  <header class="mast"><div class="container bar">
+    <a class="brand" href="/" aria-label="ريفو، الرئيسية"><svg class="wordmark" viewBox="0 0 2782.25 715.8203125" aria-hidden="true"><use href="#revo-wordmark"/></svg></a>
+    <nav id="navigation" aria-label="التنقل الرئيسي"><a href="/">الرئيسية</a><a href="/#try">جرّب الحلول</a><a href="/whatsapp-orders/">دليل واتساب</a><a href="/agencies/" aria-current="page">للوكالات</a><a href="/#faq">الأسئلة الشائعة</a><a class="mobile-contact" href="/#start">تواصل معنا</a></nav>
+    <div class="bar-tools">
+      <label class="market"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 12a9.5 9.5 0 1 1-19 0 9.5 9.5 0 1 1 19 0M2.5 12h19M12 2.5c5.4 5.3 5.4 13.7 0 19-5.4-5.3-5.4-13.7 0-19Z"/></svg><select id="market" aria-label="اختر السوق"><option value="gcc" data-city="الرياض">الخليج</option><option value="sa" data-city="الرياض">السعودية</option><option value="ae" data-city="دبي">الإمارات</option><option value="kw" data-city="الكويت">الكويت</option><option value="qa" data-city="الدوحة">قطر</option><option value="bh" data-city="المنامة">البحرين</option><option value="om" data-city="مسقط">عُمان</option><option value="sy" data-city="دمشق">سوريا</option></select><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+      <a class="btn top-link" href="/#start">تواصل معنا <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 18 6 6m0 10V6h10"/></svg></a>
+      <button id="nav-toggle" aria-controls="navigation" aria-expanded="false" aria-label="القائمة"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 17h18"/></svg></button>
+    </div>
+  </div></header>
   <main id="main">
-    <p class="eyebrow">ريفو لوكالات التسويق في سوريا</p>
-    <h1>من تعليق على الإعلان إلى <mark class="hl">طلب حجز</mark></h1>
-    <p class="section-lead">تقدّم ريفو (REVO) خدمة أتمتة الردود باسم وكالتك (White Label). تديرون الحملة والعلاقة مع العميل، ونجهّز الردود ورابط الطلب وطريقة وصول التفاصيل إلى فريقه.</p>
-    <section>
-      <h2>كيف تعمل الخدمة في حملة لمعهد لغات؟</h2>
-      <p>لنفترض أن متابعاً كتب تحت إعلان المعهد «في دورة مسائية للمبتدئين؟». نجهّز رداً باللهجة التي تعتمدها الوكالة، مع رابط يتيح له تحديد مستواه والفترة التي تناسبه.</p>
-      <p class="sample"><strong>مثال على رد باللهجة السورية</strong>أهلاً فيك! فيك تختار الفترة المسائية وتحدّد مستواك من رابط التسجيل. فريق المعهد بيتواصل معك ليخبرك بالمواعيد المتاحة.</p>
-      <p class="sample"><strong>ما يصل إلى قسم التسجيل</strong>لغة إنجليزية · مستوى مبتدئ · فترة مسائية · التواصل عبر واتساب.</p>
-      <a class="link-quiet" href="/#institutes">جرّب اختيار الدورة كما يراها الطالب</a>
-    </section>
-    <section>
+    <section class="splash tool-hero" id="top" aria-labelledby="hero-title">
+    <div class="container split"><div class="pitch"><p class="kicker"><i></i>ريفو لوكالات التسويق في <span data-place>الخليج</span></p>
+  <h1 id="hero-title">من تعليق على إعلان<br><span>إلى طلب حجز.</span></h1>
+  <p class="intro">ندير الردود الآلية ونماذج الطلب باسم وكالتك. أنتم تديرون الحملة، وفريق عميلكم يستلم تفاصيل كل طلب على تيليغرام أو في جداول Google Sheets.</p>
+  <div class="actions"><a href="#responses" class="btn btn-primary">جرّب الردود <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg></a><a class="btn btn-secondary" href="/#start" data-agency target="_blank" rel="noopener">ناقش حملتك <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 11.6a9.5 9.5 0 0 1-14 8.5L2 21.8l1.6-5.3a9.5 9.5 0 1 1 17.9-4.9Z M8 7q-2 2 1 6t6 3l1.5-2-3-1.5-1 1Q10 12 10 10l1-1-1.5-2Z"/></svg></a></div></div>
+    <div class="art"><div class="orbit" aria-hidden="true"><i></i><i></i><i></i></div><div class="workbench calculator">
+  <h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2 4 14h7l-1 8 10-12h-7l1-8Z"/></svg> حاسبة تحويل الحملة</h2>
+  <div class="result"><div class="gauge"><strong id="rate">25%</strong></div><div><strong>نسبة الحجز من الاستفسارات</strong><p id="rate-text" aria-live="polite">5 حجوزات من 20 استفساراً</p></div></div>
+  <div class="sliders"><label for="leads">الاستفسارات<output id="leads-value" for="leads">20</output></label><input id="leads" type="range" min="1" max="250" value="20"><label for="forms">الطلبات المكتملة<output id="forms-value" for="forms">8</output></label><input id="forms" type="range" min="0" max="20" value="8"><label for="booked">الحجوزات المؤكدة<output id="booked-value" for="booked">5</output></label><input id="booked" type="range" min="0" max="8" value="5"></div>
+  <div class="note-row"><small>مثال حسابي قابل للتعديل</small><button class="btn" id="reset-calc"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></svg> إعادة ضبط</button></div>
+ </div></div></div>
+  </section>
+    <div class="container article"><section id="responses">
+ <h2>كيف تردّ وكالتك على التعليقات؟</h2>
+ <p>اختر الحملة وشاهد مثالاً على الرد بلهجة تناسب جمهورك. يمكنك تغيير السوق من أعلى الصفحة للمقارنة بين الصياغة الخليجية والسورية.</p>
+ <div class="reply-choices" role="group" aria-label="نوع الحملة">
+  <button aria-pressed="true" data-kind="institutes">معهد لغات</button>
+  <button aria-pressed="false" data-kind="stores">متجر عطور</button>
+  <button aria-pressed="false" data-kind="clinics">عيادة أسنان</button>
+ </div>
+ <div class="conversation" aria-live="polite"><p id="question">عندكم دورة مسائية للمبتدئين؟</p>
+ <p id="answer">حيّاك! اختر الفترة المسائية وحدّد مستواك من رابط التسجيل، وفريق المعهد يتواصل معك بالمواعيد المتاحة.</p>
+ <a class="link-quiet" href="/#institutes" id="reply-demo">جرّب النموذج <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg></a></div>
+ </section>    <section>
       <h2>ماذا نجهّز مع وكالتكم؟</h2>
       <ol>
-        <li><strong>ردود التعليقات والرسائل.</strong> نراجع الأسئلة المتكررة ونكتب الردود باللهجة السورية أو الخليجية حسب جمهور الحملة. نتفق معكم على الأسئلة التي يجيب عنها الفريق مباشرة.</li>
+        <li><strong>ردود التعليقات والرسائل.</strong> نراجع الأسئلة المتكررة ونكتب الردود باللهجة الخليجية أو السورية حسب جمهور الحملة. نتفق معكم على الأسئلة التي يجيب عنها الفريق مباشرة.</li>
         <li><strong>رابط طلب أو حجز.</strong> نختار معكم الحقول الضرورية لكل حملة. في إعلان عيادة مثلاً، يختار المراجع الخدمة والفترة المناسبة ويؤكد موظف الاستقبال الموعد لاحقاً.</li>
         <li><strong>تسليم الطلب.</strong> يمكن إرسال تنبيه إلى فريق العميل عبر تيليغرام أو تسجيل الطلب في جدول Google Sheets حسب طريقة المتابعة المتفق عليها.</li>
       </ol>
@@ -119,12 +205,13 @@
     <section class="next">
       <h2>لنبدأ بحملة واحدة</h2>
       <p>أرسلوا لنا نوع النشاط، ومثالاً عن سؤال يتكرر تحت الإعلان، وأين يفضّل الفريق استلام الطلبات. تكفي أمثلة من دون أسماء العملاء أو أرقامهم.</p>
-      <a class="btn btn-primary" href="/#start">تواصل مع ريفو لمناقشة الحملة</a>
+      <a class="btn btn-primary" href="/#start" data-agency target="_blank" rel="noopener">تواصل مع ريفو لمناقشة الحملة</a>
     </section>
-  </main>
-  <footer>
-    <a class="link-quiet" href="/">ريفو REVO</a>
-    <a class="link-quiet" href="/whatsapp-orders/">دليل طلبات واتساب</a>
-  </footer>
+</div>
+  </main><footer class="site-footer"><div class="container footer-inner">
+   <a class="brand" href="/" aria-label="الصفحة الرئيسية"><svg class="wordmark" viewBox="0 0 2782.25 715.8203125" aria-hidden="true"><use href="#revo-wordmark"/></svg></a>
+   <p>ريفو لحلول الطلب والحجز وأتمتة الردود في الخليج وسوريا.</p>
+   <nav aria-label="روابط إضافية"><a href="/whatsapp-orders/">دليل واتساب</a><a href="/agencies/">للوكالات</a><a href="https://www.instagram.com/rev0tech/" rel="noopener" target="_blank">إنستغرام <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 18 6 6m0 10V6h10"/></svg></a></nav>
+  </div></footer>
 </body>
 </html>
